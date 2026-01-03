@@ -1,0 +1,4 @@
+- [ ] Perbaiki responsive table di laporan.php untuk mobile
+- [ ] Kurangi padding dan ukuran teks pada mobile
+- [ ] Pastikan scroll horizontal smooth
+- [ ] Test tampilan mobile

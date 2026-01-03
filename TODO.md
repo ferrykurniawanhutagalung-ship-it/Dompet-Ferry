@@ -1,0 +1,4 @@
+- [x] Ubah link hapus di index.php untuk menggunakan showDeleteModal(id)
+- [x] Tambahkan HTML modal konfirmasi hapus sebelum </body>
+- [x] Tambahkan JavaScript functions: showDeleteModal, hideDeleteModal, confirmDelete
+- [x] Test modal functionality (implemented and ready)
